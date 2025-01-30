@@ -7,7 +7,7 @@
 ## Confussion mattrix EfficientnetB1 20 Epoc:
 ![efficientnet_b1_20ep_epoch_13 pth_confusion_matrix](https://github.com/user-attachments/assets/2de88766-fdd7-4e66-a860-f3e7357a9e7b)
 ## Confussion mattrix mobilenet_v2_20ep:
-![Uploading mobilenet_v2_20ep_epoch_16.pth_confusion_matrix.png…]()
+![mobilenet_v2_20ep_epoch_16 pth_confusion_matrix](https://github.com/user-attachments/assets/83a15257-d322-456a-aff8-47585cfe7df2)
 ## Confussion mattrix mobilenet_v3_large_20ep:
 ![mobilenet_v3_large_20ep_epoch_10 pth_confusion_matrix](https://github.com/user-attachments/assets/b907ac2e-5e54-499c-82ca-485fe973a2df)
 ## Confussion mattrix mobilenet_v3_small_20ep:
